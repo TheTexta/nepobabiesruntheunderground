@@ -25,6 +25,13 @@ Any static HTTP server can substitute for Python; use HTTP rather than opening H
 Internet access is needed for D3 from jsDelivr and the journal's Bandcamp embed.
 If local assets appear stale, unregister this localhost origin's service worker and clear its site cache in browser developer tools.
 
+## Portfolio previews
+
+In the `dextery.dev` project browser, a preview link opens its destination as the full page.
+Clicking elsewhere in the preview opens the project's home page.
+The embedding page can also use `https://www.dextery.dev` or HTTP on `localhost` or `127.0.0.1`.
+Standalone pages and embeds without an allowed referrer keep their normal controls.
+
 ## Structure and design
 
 - [index.html](index.html) combines layered images, CSS blending, and custom WebGL2 shaders under [assets/](assets/).
