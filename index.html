@@ -6,17 +6,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#000000" />
   <title>nepobabiesruntheunderground</title>
+  <meta name="description" content="Explore Dexter Young's WebGL collage, interactive photo graph and journal. Contains flashing imagery and animation." />
 
   <link rel="canonical" href="https://thetexta.github.io/nepobabiesruntheunderground/index.html" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 
   <!-- Favicons -->
-  <link rel="icon" type="image/png" href="/assets/images/favicons/favicon-96x96.png" sizes="96x96" />
-  <link rel="icon" type="image/svg+xml" href="/assets/images/favicons/favicon.svg" />
-  <link rel="shortcut icon" href="/assets/images/favicons/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicons/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-title" content="MyWebSite" />
-  <link rel="manifest" href="/assets/images/favicons/site.webmanifest" />
+  <link rel="icon" type="image/png" href="assets/images/favicons/favicon-96x96.png" sizes="96x96" />
+  <link rel="shortcut icon" href="assets/images/favicons/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="nepobabies" />
+  <link rel="manifest" href="assets/images/favicons/site.webmanifest" />
 
 
   <script defer src="assets/js/tvstatic.js"></script>
@@ -91,7 +91,7 @@
     </section>
 
     <section id="me-section">
-      <a href="./portfolio.html" aria-label="About me">
+      <a href="./portfolio.html" aria-label="Photo graph">
         <picture>
           <source srcset="assets/images/me_background.webp" type="image/webp" />
           <img src="assets/images/me_background.gif" alt="" class="me_background me" loading="lazy" aria-hidden="true" />
@@ -112,7 +112,7 @@
     </section>
 
     <section id="pilleater-section">
-      <a href="./me.html" aria-label="nepobabiesruntheunderground on Spotify">
+      <a href="./me.html" aria-label="Journal">
         <img src="assets/images/pilleater.png" alt="" class="pilleater-image" id="pilleater-background" aria-hidden="true" />
         <img src="assets/images/pilleater.png" alt="" class="pilleater-image-foreground pilleater-image" id="pilleater-foreground" aria-hidden="true" />
       </a>
@@ -335,13 +335,6 @@
     window.addEventListener("mouseover", () => {
       cursorCanvas.style.opacity = 1;
     });
-
-    // SERVICE WORKER REGISTRATION
-    if ("serviceWorker" in navigator) {
-      window.addEventListener("load", () => {
-        navigator.serviceWorker.register("sw.js");
-      });
-    }
   </script>
 </body>
 

@@ -23,7 +23,13 @@ python3 -m http.server 8000 --bind 127.0.0.1
 Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/). Stop the server with `Ctrl+C`.
 Any static HTTP server can substitute for Python; use HTTP rather than opening HTML files directly, because the site fetches JSON and shaders and loads JavaScript modules.
 Internet access is needed for D3 from jsDelivr and the journal's Bandcamp embed.
-If local assets appear stale, unregister this localhost origin's service worker and clear its site cache in browser developer tools.
+The site no longer registers a service worker. On an older checkout, unregister the previous worker if assets appear stale.
+
+## Portfolio release
+
+The portfolio pins this repository as a submodule. Keep all image paths relative so the site still runs standalone. The portfolio build serves the graph, collage and journal images from `media.dextery.dev/nepobabies/` and uses its own locked copy of D3.
+
+[`media.json`](media.json) lists the public images relative to `assets/images/` with their SHA-256 checksums. Its revision identifies the commit containing the image bytes. Keep it unchanged for code-only updates. For new media, commit the originals first, then update the revision and checksums in a separate commit. Verify delivery for every listed image before updating the portfolio pin. Never include unpublished files, alternate masters or editor files.
 
 ## Portfolio previews
 
